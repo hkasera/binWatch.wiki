@@ -1,5 +1,11 @@
 #Welcome to the binWatch wiki!
 
+
+**Web URL** : http://binwatch-ghci.rhcloud.com/
+
+**Requirements Doc** : http://www.acehacker.com/ghci2015/project3.pdf
+
+
 ## API REFERENCE
 
 ### 1. GET all bins  

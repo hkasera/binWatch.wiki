@@ -20,6 +20,10 @@ Response Format :
        "fill": "70",
        "humidity": 14,
        "isActive": false,
+        "address": {
+              "area": "Sadduguntepalya",
+             "city": "Bengaluru"
+        },
        "latitude": 12.927991,
        "longitude": 77.603817,
        "name": "1/0, Bismillahnagar, Sadduguntepalya, Bengaluru, Karnataka 560029, India",
@@ -37,10 +41,14 @@ Response Format :
 
     [
      {
-       "_id": "5603a582990b1b67be000002",
+      "_id": "5603a582990b1b67be000002",
        "fill": "70",
        "humidity": 14,
        "isActive": false,
+        "address": {
+              "area": "Sadduguntepalya",
+             "city": "Bengaluru"
+        },
        "latitude": 12.927991,
        "longitude": 77.603817,
        "name": "1/0, Bismillahnagar, Sadduguntepalya, Bengaluru, Karnataka 560029, India",

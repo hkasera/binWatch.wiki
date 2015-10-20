@@ -12,6 +12,8 @@
 
 **URL** : http://binwatch-ghci.rhcloud.com/get/bins
 
+**METHOD** : GET
+
 Response Format : 
 
     [
@@ -37,6 +39,8 @@ Response Format :
 
 **URL** : http://binwatch-ghci.rhcloud.com/get/bin/:id
 
+**METHOD** : GET
+
 Response Format : 
 
     [
@@ -56,3 +60,29 @@ Response Format :
       "type": "dry"
      }
     ]
+
+### 3. GET bins near a location
+
+**URL** : http://binwatch-ghci.rhcloud.com/get/bin/:id/:latitude/:longitude
+
+**METHOD** : GET
+
+### 4. GET bin sensor activity
+
+**URL** : http://binwatch-ghci.rhcloud.com/get/bin/:id/activity
+
+**METHOD** : GET
+
+### 5. GET bin sensor activity over a time range
+
+**URL** : http://binwatch-ghci.rhcloud.com/get/bin/:id/activity
+
+**METHOD** : POST
+
+**PARAMS** : 
+
+     `start`: Start Date
+
+     `end`: End Date
+
+     `param`: bin attribute (humidity|temperature) `Optional`

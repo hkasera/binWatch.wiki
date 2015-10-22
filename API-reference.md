@@ -64,6 +64,7 @@
 
       `http://binwatch-ghci.rhcloud.com/get/bins/12.92/77.60`
 
+
   * Returns bins for a page (page limit 15)
 
       **URL**             : [BASE_URL]/get/bins/:latitude/:longitude/page/:pagenumber
@@ -97,6 +98,7 @@
       **Response Format** : https://api.myjson.com/bins/3omdc
 
       `http://binwatch-ghci.rhcloud.com/get/bin/562115d1990b1b59a5000001/activity`
+
 
   * Returns sensor data of the bin for a page (page limit 15)
 

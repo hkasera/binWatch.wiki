@@ -138,3 +138,13 @@
      `param`: bin attribute (humidity|temperature) `Optional`
 
 Note : Pagination params for time range api are same as for all the api's 
+
+
+## Error Status Codes 
+
+### 400 : If the input is not correct
+
+     {
+         "errorCode": 102,
+         "errorText": "Invalid Input"
+     }

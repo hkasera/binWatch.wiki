@@ -9,69 +9,117 @@
 ## API REFERENCE
 
 ### 1. GET all bins  
+        
+  * Returns all the bins (default limit 15)
 
-**URL** : http://binwatch-ghci.rhcloud.com/get/bins
+      **URL**             : [BASE_URL]/get/bins
 
-**METHOD** : GET
+      **METHOD**          : GET
 
-Response Format : 
+      **Response Format** : https://api.myjson.com/bins/3omdc
 
-    [
-    {
-       "_id": "5603a582990b1b67be000002",
-       "fill": "70",
-       "humidity": 14,
-       "isActive": false,
-        "address": {
-              "area": "Sadduguntepalya",
-             "city": "Bengaluru"
-        },
-       "latitude": 12.927991,
-       "longitude": 77.603817,
-       "name": "1/0, Bismillahnagar, Sadduguntepalya, Bengaluru, Karnataka 560029, India",
-       "temperature": 26.2627,
-      "type": "dry"
-    },
-    ...
-    ]
+      `http://binwatch-ghci.rhcloud.com/get/bins`
+
+  * Returns bins for a page (page limit 15)
+
+      **URL**             : [BASE_URL]/get/bins/page/:pagenumber
+
+      **METHOD**          : GET
+
+      **Response Format** : https://api.myjson.com/bins/3omdc
+
+      `http://binwatch-ghci.rhcloud.com/get/bins/page/1`
+
+
+  * Returns bins for a page and specify custom page limit (max page limit 15)
+
+       **URL**             : [BASE_URL]/get/bins/page/:pagenumber/:limit
+
+       **METHOD**          : GET
+
+       **Response Format** : https://api.myjson.com/bins/3omdc
+
+       `http://binwatch-ghci.rhcloud.com/get/bins/page/1/3`
+
 
 ### 2. GET a bin detail  
 
-**URL** : http://binwatch-ghci.rhcloud.com/get/bin/:id
+**URL**             : http://binwatch-ghci.rhcloud.com/get/bin/:id
 
-**METHOD** : GET
+**METHOD**          : GET
 
-Response Format : 
+**Response Format** : https://api.myjson.com/bins/4zrwg
 
-    [
-     {
-      "_id": "5603a582990b1b67be000002",
-       "fill": "70",
-       "humidity": 14,
-       "isActive": false,
-        "address": {
-              "area": "Sadduguntepalya",
-             "city": "Bengaluru"
-        },
-       "latitude": 12.927991,
-       "longitude": 77.603817,
-       "name": "1/0, Bismillahnagar, Sadduguntepalya, Bengaluru, Karnataka 560029, India",
-       "temperature": 26.2627,
-      "type": "dry"
-     }
-    ]
+   
 
 ### 3. GET bins near a location
 
-**URL** : http://binwatch-ghci.rhcloud.com/get/bin/:id/:latitude/:longitude
+ * Returns all the bins (default limit 15)
 
-**METHOD** : GET
+      **URL**             : [BASE_URL]/get/bins/:latitude/:longitude
+
+      **METHOD**          : GET
+
+      **Response Format** : https://api.myjson.com/bins/3omdc
+
+      `http://binwatch-ghci.rhcloud.com/get/bins/12.92/77.60`
+
+  * Returns bins for a page (page limit 15)
+
+      **URL**             : [BASE_URL]/get/bins/:latitude/:longitude/page/:pagenumber
+
+      **METHOD**          : GET
+
+      **Response Format** : https://api.myjson.com/bins/3omdc
+
+      `http://binwatch-ghci.rhcloud.com/get/bins/12.92/77.60/page/1`
+
+
+  * Returns bins for a page and specify custom page limit (max page limit 15)
+
+       **URL**             : [BASE_URL]/get/bins/:latitude/:longitude/page/:pagenumber/:limit
+
+       **METHOD**          : GET
+
+       **Response Format** : https://api.myjson.com/bins/3omdc
+
+       `http://binwatch-ghci.rhcloud.com/get/bins/12.92/77.60/page/1/3`
+
 
 ### 4. GET bin sensor activity
 
-**URL** : http://binwatch-ghci.rhcloud.com/get/bin/:id/activity
+ * Returns sensor data of the bin the bins (default limit 15)
 
-**METHOD** : GET
+      **URL**             : [BASE_URL]/get/bin/:id/activity
+
+      **METHOD**          : GET
+
+      **Response Format** : https://api.myjson.com/bins/3omdc
+
+      `http://binwatch-ghci.rhcloud.com/get/bin/562115d1990b1b59a5000001/activity`
+
+  * Returns sensor data of the bin for a page (page limit 15)
+
+      **URL**             : [BASE_URL]/get/bin/:id/activity/page/:pagenumber
+
+      **METHOD**          : GET
+
+      **Response Format** : https://api.myjson.com/bins/3omdc
+
+      `http://binwatch-ghci.rhcloud.com/get/bin/562115d1990b1b59a5000001/activity/page/1`
+
+
+  * Returns sensor data of the bin for a page and specify custom page limit (max page limit 15)
+
+       **URL**             : [BASE_URL]/get/bin/:id/activitypage/:pagenumber/:limit
+
+       **METHOD**          : GET
+
+       **Response Format** : https://api.myjson.com/bins/3omdc
+
+       `http://binwatch-ghci.rhcloud.com/get/bin/562115d1990b1b59a5000001/activity/page/1/3`
+
+
 
 ### 5. GET bin sensor activity over a time range
 
@@ -86,3 +134,5 @@ Response Format :
      `end`: End Date
 
      `param`: bin attribute (humidity|temperature) `Optional`
+
+Note : Pagination params for time range api are same as for all the api's 

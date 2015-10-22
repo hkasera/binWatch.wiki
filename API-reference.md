@@ -137,6 +137,14 @@
 
      `param`: bin attribute (humidity|temperature) `Optional`
 
+
+### 6. Predict bin next fill time
+
+**URL** : http://binwatch-ghci.rhcloud.com/get/bin/:id/prediction
+
+**METHOD** : GET
+
+
 Note : Pagination params for time range api are same as for all the api's 
 
 

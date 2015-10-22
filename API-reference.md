@@ -54,7 +54,7 @@
 
 ### 3. GET bins near a location
 
- * Returns all the bins (default limit 15)
+  * Returns all the bins (default limit 15)
 
       **URL**             : [BASE_URL]/get/bins/:latitude/:longitude
 
@@ -89,7 +89,7 @@
 
 ### 4. GET bin sensor activity
 
- * Returns sensor data of the bin the bins (default limit 15)
+  * Returns sensor data of the bin the bins (default limit 15)
 
       **URL**             : [BASE_URL]/get/bin/:id/activity
 

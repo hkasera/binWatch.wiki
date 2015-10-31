@@ -35,3 +35,9 @@ We have created an API which will follow the algorithmic calculation to store es
 
      curl -H "Content-Type: application/json" -X POST -d '{"key":"AIzaSyATUDNMyqUpSjLyBDlO3WWTQQH4FtgjyTU"}' http://binwatch-ghci.rhcloud.com/bin/predict/:binID
 
+
+### List of Areas where the bins are placed currently : 
+
+* Koramangala, Bengaluru, Karnataka, India
+* Majestic, Bengaluru, Karnataka, India
+* Hoodi, Bengaluru, Karnataka, India

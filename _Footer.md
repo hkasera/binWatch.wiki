@@ -1,1 +1,1 @@
-Copyright Bin Watch 2015
+Copyright &copy; Bin Watch 2015

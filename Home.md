@@ -1,4 +1,4 @@
-Welcome to the binWatch wiki!
+Welcome to the Bin Watch wiki!
 
 This is project #3 of GHCI Hackathon 2015.
 

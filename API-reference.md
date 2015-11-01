@@ -52,7 +52,7 @@
 
    
 
-### 3. GET bins near a location
+### 3. GET bins near a location [**](https://github.com/hkasera/binWatch/wiki/How-nearby-bins-are-calculated%3F)
 
   * Returns all the bins (default limit 15)
 

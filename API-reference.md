@@ -156,3 +156,5 @@ Note : Pagination params for time range api are same as for all the api's
          "errorCode": 102,
          "errorText": "Invalid Input"
      }
+
+** : https://github.com/hkasera/binWatch/wiki/How-nearby-bins-are-calculated%3F
